@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL -o c:/Repos/HunterPrice/intranet/images/background.png \"https://web.hunterprice.co.uk/intranet/images/background.png\")",
+      "Bash(curl -sL -o c:/Repos/HunterPrice/intranet/images/HPLogo.png \"https://web.hunterprice.co.uk/intranet/images/HPLogo.png\")",
+      "WebFetch(domain:hunterprice.co.uk)",
+      "Bash(curl -sL -o c:/Repos/HunterPrice/intranet/images/favicon.ico \"https://hunterprice.co.uk/favicon.ico\")",
+      "Bash(curl -sL -o c:/Repos/HunterPrice/intranet/images/logo-colour.svg \"https://hunterprice.co.uk/wp-content/themes/hunter-price/assets/dist/img/logo-colour.svg\")",
+      "WebFetch(domain:use.typekit.net)"
+    ]
+  }
+}
